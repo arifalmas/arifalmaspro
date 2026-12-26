@@ -1,0 +1,652 @@
+/* Hero */
+.hero {
+  background: var(--night);
+  color: #fff;
+  text-align: center;
+  padding: 92px 0 60px;
+  font-family: var(--font-display), sans-serif;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.22;
+}
+
+.hero-stickers {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  vertical-align: middle;
+}
+
+.sticker {
+  height: 40px;
+  width: auto;
+  animation: float 4s ease-in-out infinite;
+}
+
+.sticker-photo {
+  width: 40px;
+  border-radius: 8px;
+  background: var(--orange);
+  animation-delay: -2s;
+}
+
+
+.hero-sub {
+  max-width: 540px;
+  margin: 34px auto 40px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.hero-sub mark {
+  border-radius: 4px;
+  padding: 0 4px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.mark-orange {
+  background: #ff7a50;
+}
+
+.mark-green {
+  background: #0fd68c;
+}
+
+.flag-a {
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin: 0 0.04em;
+  border-radius: 50%;
+  background: #f42a41;
+  color: transparent;
+  overflow: hidden;
+  animation: beat 2.4s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% {
+    translate: 0 -6px;
+    rotate: 4deg;
+  }
+}
+
+@keyframes beat {
+  50% {
+    scale: 1.3;
+  }
+}
+
+/* Ported sections: fit them into the single home page */
+.pg-impact,
+.pg-xp,
+.pg-fv,
+.pg-tm {
+  padding: 0 20px;
+}
+
+.pg-impact {
+  background: var(--night);
+  padding-bottom: 28px;
+}
+
+.pg-impact .we-wrap,
+.pg-xp .we-wrap,
+.pg-fv .we-wrap,
+.pg-tm .we-wrap {
+  max-width: var(--content);
+  margin-inline: auto;
+}
+
+.pg-impact .is-title {
+  padding-top: 0;
+}
+
+.pg-xp {
+  padding-top: 72px;
+  padding-bottom: 40px;
+}
+
+.pg-fv {
+  padding-top: 40px;
+  padding-bottom: 72px;
+}
+
+.pg-tm {
+  padding-top: 56px;
+  padding-bottom: 72px;
+}
+
+.pg-impact h2,
+.pg-impact h3,
+.pg-xp,
+.pg-fv,
+.pg-tm {
+  font-family: var(--font-display), sans-serif;
+}
+
+.pg-xp img.xp-logo {
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.pg-xp .xp-co:not(:first-child) img.xp-logo {
+  border-radius: 50%;
+}
+
+.pg-xp .xp-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.pg-xp .xp-foot .xp-skills {
+  margin: 0;
+}
+
+.pg-xp .xp-link {
+  color: var(--orange-ink);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.pg-xp .xp-role {
+  transition: opacity 0.6s, transform 0.6s, translate 0.3s, box-shadow 0.3s;
+}
+
+.pg-xp .xp-role:hover {
+  translate: 6px 0;
+  box-shadow: 0 12px 30px rgb(20 20 20 / 9%);
+}
+
+.pg-fv .fv-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.fv-note {
+  flex: none;
+  width: 84px;
+  padding: 8px 10px 16px;
+  background: var(--orange);
+  border-radius: 3px 8px 24px 3px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.25;
+  rotate: 2deg;
+  transition: rotate 0.3s, scale 0.3s;
+}
+
+.fv-note span {
+  display: block;
+  font-size: 18px;
+}
+
+.fv-note:hover {
+  rotate: -4deg;
+  scale: 1.08;
+}
+
+/* Education */
+.edu {
+  background: var(--night);
+  color: #fff;
+  padding: 40px 0 92px;
+  font-family: var(--font-display), sans-serif;
+}
+
+.edu-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 40px;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+.edu-title svg {
+  width: 40px;
+}
+
+.edu-grid {
+  display: grid;
+  grid-template-columns: 1.33fr 1fr;
+  gap: 24px;
+}
+
+.edu-book {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1.37fr;
+}
+
+.edu-page {
+  background: var(--orange);
+  border-radius: 14px;
+  padding: 22px 20px;
+  transition: translate 0.3s, rotate 0.3s;
+}
+
+.edu-page + .edu-page {
+  background: #ea5525;
+  padding-left: 30px;
+}
+
+.edu-page:hover {
+  translate: 0 -6px;
+  rotate: -0.6deg;
+}
+
+.edu-page h3 {
+  margin: 0 0 18px;
+  font-size: 16px;
+}
+
+.edu-page ul {
+  margin: 0;
+  padding-left: 14px;
+  font-size: 10.5px;
+  line-height: 1.45;
+}
+
+.edu-spine {
+  position: absolute;
+  top: 40px;
+  left: calc(100% / 2.37 - 11px);
+  display: grid;
+  gap: 8px;
+}
+
+.edu-spine i {
+  width: 22px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--night);
+}
+
+.edu-bulb {
+  position: absolute;
+  width: 72px;
+  left: 16%;
+  bottom: -40px;
+  animation: float 5s ease-in-out infinite;
+}
+
+.edu-side {
+  display: grid;
+  gap: 10px;
+}
+
+.edu-cert,
+.edu-talk {
+  position: relative;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.edu-cert h3 {
+  margin: 0 0 12px;
+  font-size: 11px;
+}
+
+.edu-cert p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.edu-wink {
+  position: absolute;
+  width: 70px;
+  right: -26px;
+  bottom: -18px;
+  transition: rotate 0.4s;
+  z-index: 1;
+}
+
+.edu-cert:hover .edu-wink {
+  rotate: 360deg;
+}
+
+.edu-talk {
+  display: flex;
+  align-items: center;
+}
+
+.dark-btn {
+  background: var(--ink);
+  color: #fff;
+  border-radius: 999px;
+  padding: 14px 22px;
+}
+
+/* Teaching, FAQ and contact bands */
+.teaching.pg-pe,
+.faq.pg-pe,
+.connect-band.pg-pe {
+  padding: 84px 0;
+}
+
+.faq.pg-pe {
+  background: #fff;
+  color: var(--ink);
+}
+
+.faq.pg-pe .kick {
+  color: #c73f0c;
+}
+
+.faq.pg-pe mark {
+  color: var(--orange-ink);
+}
+
+.connect-band.pg-pe {
+  background: var(--orange);
+  color: var(--ink);
+}
+
+.connect-band.pg-pe .kick {
+  color: var(--ink);
+}
+
+.pg-pe h2 {
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(28px, 4.6vw, 44px);
+}
+
+.pg-pe .card:hover {
+  translate: 0 -6px;
+}
+
+.pg-pe .lesson {
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 860px;
+  margin: 34px auto 0;
+}
+
+.pg-pe .globe text {
+  font-family: var(--font-inter), sans-serif;
+}
+
+.pg-pe a.way {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Testimonial deck: the stacked cards fan out on hover */
+.pg-tm .tm-card {
+  cursor: pointer;
+}
+
+.pg-tm .tm-deck:hover .tm-card {
+  transform: translateY(calc(var(--p) * -20px)) translateX(calc(var(--r) * 10px)) rotate(calc(var(--r) * 1.8deg))
+    scale(calc(1 - var(--p) * 0.04));
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding-top: 56px;
+  }
+
+  .edu-grid,
+  .edu-book {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .edu-spine {
+    display: none;
+  }
+
+  .edu-bulb {
+    left: auto;
+    right: 10px;
+    bottom: -20px;
+  }
+
+  .edu-wink {
+    right: -10px;
+  }
+
+  .edu-talk {
+    min-height: 100px;
+  }
+
+  .fv-note {
+    display: none;
+  }
+}
+
+/* Final design: no accent bars on impact stats, no borders on idle cards. */
+.pg-impact .is-stat::before {
+  content: none;
+}
+.pg-pe .q {
+  border-color: transparent;
+  transition: background 0.2s, transform 0.2s;
+}
+.pg-pe .q:hover {
+  transform: translateX(4px);
+}
+.pg-pe .q:not([aria-pressed="true"]):hover {
+  background: #fff4ee;
+}
+
+/* Heading and card stickers. */
+.xp-sticker {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  margin-left: 8px;
+  vertical-align: -3px;
+  animation: xp-wobble 5s ease-in-out infinite;
+}
+@keyframes xp-wobble {
+  50% {
+    transform: rotate(14deg);
+  }
+}
+.pg-fv .fv-impact {
+  position: relative;
+}
+.fv-book {
+  position: absolute;
+  top: -20px;
+  right: 14px;
+  width: 44px;
+  height: 48px;
+  animation: xp-wobble 6s ease-in-out infinite;
+}
+
+.pg-fv .fv-floor {
+  border-top: 0;
+}
+.pg-xp .xp-h .xp-sticker {
+  animation-name: xp-wobble;
+}
+.pg-xp .xp-h svg.is-star {
+  margin-left: 8px;
+}
+
+/* Keep "Head of Web" readable: the role spans only three months. */
+@media (min-width: 700px) {
+  .pg-xp .xp-bar[href="#r-wac"] {
+    min-width: 92px;
+  }
+}
+
+/* Keep the sticker clear of the education text. */
+.edu-page {
+  padding-bottom: 44px;
+}
+
+/* Tablet */
+@media (min-width: 761px) and (max-width: 960px) {
+  .edu-grid {
+    grid-template-columns: 1fr;
+  }
+  .edu-side {
+    grid-template-columns: 1.4fr 1fr;
+    margin-top: 28px;
+  }
+}
+@media (max-width: 960px) {
+  .edu-wink {
+    right: -8px;
+  }
+}
+@media (min-width: 600px) and (max-width: 940px) {
+  .pg-impact .is-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pg-impact .is-or {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 12px;
+  }
+  .pg-impact .is-or > :first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Hero: stepped backdrop and hand-drawn stickers. */
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-blocks {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: -1;
+  width: 100%;
+  height: 140px;
+}
+
+.sticker-idea {
+  display: inline-block;
+  width: 0.82em;
+  height: 1.05em;
+  vertical-align: -0.22em;
+}
+
+.fv-note svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin-bottom: 4px;
+}
+
+.fv-note {
+  position: relative;
+}
+
+.fv-note::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  border-style: solid;
+  border-width: 16px 16px 0 0;
+  border-color: #c9791c transparent transparent;
+}
+
+.fv-note {
+  border-radius: 3px 3px 0;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%);
+}
+
+.edu-spine i {
+  position: relative;
+}
+
+.edu-spine i::before,
+.edu-spine i::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--night);
+}
+
+.edu-spine i::before {
+  left: -2px;
+}
+
+.edu-spine i::after {
+  right: -2px;
+}
+
+.hero .sticker-photo {
+  width: 1em;
+  height: 1em;
+  object-fit: cover;
+}
+
+.hero h1 .sticker:not(.sticker-photo, .sticker-idea) {
+  height: 1.02em;
+}
+
+/* Wide desktop: larger type to suit the 1216px column. */
+@media (min-width: 1100px) {
+  .hero h1 {
+    font-size: 62px;
+  }
+  .hero-sub {
+    max-width: 660px;
+    font-size: 20px;
+  }
+}
+
+/* Wide desktop: keep small card text readable in the wider column. */
+@media (min-width: 1100px) {
+  .edu-page h3 {
+    font-size: 20px;
+  }
+  .edu-page ul {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .edu-cert h3 {
+    font-size: 15px;
+  }
+  .edu-cert p {
+    font-size: 14px;
+  }
+  .pg-impact .is-stat p {
+    font-size: 15px;
+  }
+  .pg-impact .is-sub {
+    font-size: 17px;
+  }
+  .pg-impact .is-tab span {
+    font-size: 15px;
+  }
+  .pg-impact .is-note {
+    font-size: 13px;
+  }
+}
+
+/* Hero artwork stays still. */
+.hero .sticker {
+  animation: none;
+  pointer-events: none;
+  user-select: none;
+}

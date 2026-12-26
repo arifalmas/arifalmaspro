@@ -1,0 +1,142 @@
+import { LINKS, SITE } from "./site";
+
+export const IMPACT_CARDS = [
+  {
+    title: "Educational Writing",
+    icon: "book",
+    tone: "g",
+    stats: [
+      { value: 300, suffix: "+", label: "Educational blog contributions." },
+      { value: 40, suffix: "+", label: "Programming education posts for Learn with Sumit." },
+    ],
+  },
+  {
+    title: "Learning & Outreach",
+    icon: "check",
+    tone: "v",
+    stats: [
+      { value: 2000, suffix: "+", label: "Student assignments reviewed." },
+      { value: 100, suffix: "+", label: "Educational and community-focused social media posts." },
+    ],
+  },
+] as const;
+
+export const BLOG_METRICS = [
+  { name: "Times seen", value: 2.7, decimals: 2, suffix: "M+", label: "reported organic search impressions", key: "1 dot = 10,000 impressions" },
+  { name: "Clicks", value: 99, decimals: 0, suffix: "K+", label: "reported organic search clicks", key: "1 dot = 1,000 clicks" },
+  { name: "AI search", value: 43, decimals: 0, suffix: "K+", label: "reported generative AI search impressions and citations", key: "1 dot = 1,000 impressions or citations" },
+];
+
+export const SCHOOLS = [
+  {
+    title: "SSC - 4.06",
+    facts: [
+      ["Institution", "Prannathpur Bohumukhi High School"],
+      ["Group", "Science"],
+      ["Result", "GPA 4.06 / 5.00"],
+      ["Academic Focus", "Science with Higher Mathematics"],
+      ["", "Scholarship Recipient"],
+      ["", "Vice President (VP)"],
+      ["", "Served as Class Captain for 5 consecutive years"],
+    ],
+  },
+  {
+    title: "HSC - Loading",
+    facts: [
+      ["Institution", "Santahar Government College"],
+      ["Group", "Science"],
+      ["Result", "GPA 3.25 / 5.00"],
+      ["Academic Level", "Higher Secondary Certificate (HSC)"],
+      ["Academic Focus", "Science, with an interest in Technology and Computer Science"],
+    ],
+  },
+];
+
+export const CERTIFICATE = {
+  title: "Think In A Redux Way - A Professional Redux Course",
+  issuer: "Learn with Sumit - LWS",
+  issued: "Issued Sep 2022",
+  credentialId: "LWSCTXN-FO12LDGO",
+};
+
+export const BUILD_STEPS = [
+  { title: "Plan", text: "Educational content planning: what a beginner needs to know next." },
+  { title: "Write", text: "Programming tutorials and career-focused articles, plus AI agent educational content." },
+  { title: "Optimize", text: "SEO, organic search strategy, product-led content and business automation communication." },
+  { title: "Discover", text: "Visibility across traditional and AI-powered search." },
+];
+
+export const EVENTS = [
+  {
+    pass: "01",
+    name: "DevConf 1.0",
+    role: "Volunteer · The 2023 Developer Conference",
+    count: "400+",
+    countLabel: "developer learners attended",
+    host: "Presented by TechnoNext, organized by Learn with Sumit (LWS).",
+    points: [
+      "The biggest developer event in Dhaka, Bangladesh, with YouTubers, well-known personalities and industry people from abroad.",
+      "I volunteered in core areas and built a good network.",
+    ],
+    tags: "Volunteering · Core Team · Networking",
+  },
+  {
+    pass: "02",
+    name: "HeroUnion 1.0",
+    role: "Beta Unit Team Lead · Stage & Speaker Support",
+    count: "450+",
+    countLabel: "hired students under one roof",
+    host: "The Programming Hero Graduation Ceremony, organized by the Programming Hero Alumni Association.",
+    points: [
+      "Hired graduates came together to celebrate their journey and community.",
+      "I led a motivated team from pre-event planning to live execution, on and off the stage.",
+    ],
+    tags: "Team Leadership · Live Execution",
+  },
+];
+
+export const TEACHING_POINTS = [
+  "Reviewed 2,000+ student assignments.",
+  "Supported beginner programmers.",
+  "Helped learners understand programming concepts.",
+  "Shared educational resources and visual explanations.",
+  "Contributed to online learning communities.",
+  "Provided feedback to students working through programming challenges.",
+];
+
+/** Real testimonials only: each seat stays a prompt until someone shares their words. */
+export const SEATS = [
+  { tab: "Student", question: "Which concept or assignment did I help you understand?", who: "Reserved: a student I supported", context: "Learn with Sumit community" },
+  { tab: "Teammate", question: "What was it like to work with me when things got busy?", who: "Reserved: a teammate", context: "Events and content work" },
+  { tab: "Collaborator", question: "What changed while we worked together?", who: "Reserved: a collaborator", context: "Personal branding and content" },
+  { tab: "Lead", question: "What would you trust me with next?", who: "Reserved: someone who led my work", context: "Roles and projects" },
+];
+
+export const SEAT_STARTERS = ["You helped me", "Working with you felt", "One thing I noticed"];
+
+export const FAQ = [
+  ["Who is Arif Almas?", "Arif Almas is a Bangladeshi growth and content strategist with experience in technology education, SEO, community building, personal branding, and AI-focused business content."],
+  ["What does Arif specialize in?", "SEO, content strategy, business growth, educational content, community development, and personal branding."],
+  ["What industries has Arif worked in?", "Technology education, digital marketing, programming education, and AI-powered business solutions."],
+  ["What is his experience in SEO and content strategy?", "He has contributed approximately 300 educational articles, developed content strategies, and worked on organic search and AI search visibility initiatives."],
+  ["What has he contributed to Programming Hero Blog?", "He has contributed to educational content production, SEO strategy, content management, and the platform's discoverability."],
+  ["Has he worked with international teams or businesses?", "His documented professional experience is primarily rooted in Bangladesh's technology and education ecosystem. His portfolio highlights transferable skills and an interest in international collaboration."],
+  ["Is Arif open to international collaborations?", "Yes. He is interested in connecting with universities, educators, researchers, technology professionals, and organizations working on meaningful initiatives."],
+  ["How can someone connect with Arif?", `Through LinkedIn (${"in/arifalmas"}) or email at ${SITE.email}.`],
+];
+
+export const INTERESTS = [
+  "Academic opportunities and international education.",
+  "Technology and AI initiatives.",
+  "Educational innovation.",
+  "Research and learning communities.",
+  "Entrepreneurship and digital growth.",
+  "Meaningful global collaborations.",
+];
+
+export const CONTACT_WAYS = [
+  { label: "Email", value: SITE.email, href: `mailto:${SITE.email}` },
+  { label: "LinkedIn", value: "in/arifalmas", href: LINKS.linkedin },
+  { label: "Facebook", value: "coder.arifalmas", href: LINKS.facebook },
+  { label: "Location", value: SITE.location },
+];

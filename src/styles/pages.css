@@ -1,0 +1,441 @@
+/* Inner pages share one band layout on a white canvas. */
+.pg-about,
+.pg-wib,
+.pg-blog,
+.pg-contact {
+  padding: 0;
+  background: #fff;
+  color: var(--ink);
+}
+
+.pg-about .band,
+.pg-wib .band,
+.pg-blog .band,
+.pg-contact .band {
+  margin: 0;
+  padding: 72px 20px;
+}
+
+.pg-about .band > .wrap > .block,
+.pg-wib .band > .wrap > .block,
+.pg-blog .band > .wrap > .block,
+.pg-contact .band > .wrap > .block {
+  padding-top: 0;
+  margin-top: 0;
+  border: 0;
+}
+
+.pg-about .band:first-child,
+.pg-wib .band:first-child,
+.pg-blog .band:first-of-type,
+.pg-contact .band:first-child {
+  padding-top: 40px;
+}
+
+.pg-about h1,
+.pg-about h2 {
+  font-family: var(--font-display), sans-serif;
+}
+
+/* About hero portrait */
+.hero-split {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 24px;
+  align-items: center;
+}
+
+.portrait {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 360 / 440;
+  margin-inline: auto;
+  container-type: inline-size;
+}
+
+.portrait::before {
+  content: "";
+  position: absolute;
+  inset: 9% 7% auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--soft);
+}
+
+.portrait-arch {
+  position: absolute;
+  left: 19%;
+  right: 19%;
+  top: 23%;
+  bottom: 5%;
+  overflow: hidden;
+  background: var(--orange);
+  border: 4px solid var(--ink);
+  border-radius: 999px 999px 0 0;
+}
+
+.portrait-arch img {
+  object-fit: cover;
+  object-position: center bottom;
+  top: auto !important;
+  height: 92% !important;
+  transition: scale 0.5s;
+}
+
+.portrait:hover .portrait-arch img {
+  scale: 1.05;
+}
+
+.portrait-ask,
+.portrait-tag {
+  position: absolute;
+  font-weight: 700;
+  animation: float 5s ease-in-out infinite;
+}
+
+.portrait-ask {
+  top: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 27%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--orange);
+  font-size: 9cqw;
+}
+
+.portrait-tag {
+  padding: 3cqw 5cqw;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 3.8cqw;
+  white-space: nowrap;
+}
+
+.s-code {
+  top: 25%;
+  left: 7%;
+  background: var(--ink);
+  color: #fff;
+}
+
+.s-community {
+  top: 44%;
+  right: 0;
+  animation-delay: -1s;
+}
+
+.s-content {
+  top: 59%;
+  left: 8%;
+  animation-delay: -2s;
+}
+
+.s-ai {
+  top: 63%;
+  right: 3%;
+  background: var(--ink);
+  color: var(--orange);
+  animation-delay: -3s;
+}
+
+.s-since {
+  bottom: 9%;
+  left: 8%;
+  padding-inline: 7cqw;
+  background: var(--orange);
+  animation: none;
+}
+
+.pg-about .split .t {
+  margin-bottom: 8px;
+}
+
+.pg-about .term code,
+.pg-about .term blockquote {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.pg-about .int,
+.pg-about .pt {
+  cursor: pointer;
+}
+
+.pg-about .meta a {
+  color: inherit;
+}
+
+.pg-wib .w-card {
+  transition: opacity 0.6s, transform 0.6s, translate 0.3s, box-shadow 0.3s;
+}
+
+.pg-wib .w-card:hover {
+  translate: 0 -8px;
+  box-shadow: 0 22px 40px rgb(20 20 20 / 14%);
+}
+
+.pg-wib .stack a:hover .cube {
+  translate: 0 -10px;
+}
+
+.pg-wib .stack .cube {
+  transition: translate 0.3s;
+}
+
+.pg-contact .c-big a {
+  text-decoration: none;
+}
+
+.pg-blog .bl-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: var(--orange);
+  z-index: 50;
+}
+
+@media (max-width: 700px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+  }
+
+  .pg-about .band,
+  .pg-wib .band,
+  .pg-blog .band,
+  .pg-contact .band {
+    padding: 48px 20px;
+  }
+}
+
+/* Highlighted phrases: orange bold text, as in the final design. */
+:is(.pg-about, .pg-wib, .pg-contact, .pg-blog) em.hl {
+  background: none;
+  color: #e8480f;
+  padding: 0;
+}
+.pg-about .dark em.hl {
+  color: #fd5e28;
+}
+.pg-about :is(#start, .paper, .note, .post) em.hl,
+.pg-about .dark .note em.hl {
+  color: #141414;
+}
+
+/* "Early beginnings" and "Academic direction" sit on light strips. */
+.pg-about .band.paper {
+  background: #f5f4ef;
+  color: #141414;
+}
+.pg-about .paper h2,
+.pg-about #start h2 {
+  color: #141414;
+}
+.pg-about :is(.paper, #start) h2 mark {
+  color: #fd6a2c;
+}
+.pg-about :is(.paper, #start) .kick {
+  color: #141414;
+}
+
+.pg-about .term {
+  position: relative;
+}
+.pg-about .term-wink {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  width: 26px;
+  height: 26px;
+  color: #fff;
+}
+
+/* The article cover fills the 1216px column without growing too tall. */
+.bl-art article > .bl-cover {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  border-radius: 24px;
+  background: #fd5e28;
+}
+
+.bl-art .bl-answer > * {
+  margin-inline: 0;
+  text-align: left;
+}
+
+/* Markdown written in content/blog. */
+.bl-art .bl-body > p,
+.bl-art .bl-body > ul,
+.bl-art .bl-body > ol,
+.bl-art .bl-body > blockquote,
+.bl-art .bl-body > pre {
+  margin-top: 14px;
+}
+
+.bl-art .bl-body > h2 {
+  margin-top: 44px;
+  scroll-margin-top: 80px;
+}
+
+.bl-art .bl-body > h3 {
+  margin-top: 26px;
+}
+
+.bl-art .bl-body > h3 + p {
+  margin-top: 6px;
+}
+
+.bl-art .bl-body > ul {
+  list-style: disc;
+  padding-left: 22px;
+}
+
+.bl-art .bl-body > ol {
+  padding-left: 22px;
+}
+
+.bl-art .bl-body blockquote {
+  border-left: 4px solid var(--orange);
+  padding-left: 16px;
+}
+
+.bl-art .bl-body pre {
+  overflow-x: auto;
+  padding: 16px;
+  border-radius: 14px;
+  background: #141414;
+  color: #fff;
+}
+
+.bl-art .bl-body :not(pre) > code {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: #fff4ee;
+}
+
+.bl-art .bl-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.bl-art .bl-scroll {
+  overflow-x: auto;
+}
+
+.bl-art .bl-body td:first-child {
+  font-weight: 700;
+}
+
+.bl-art .bl-answer p + p {
+  margin-top: 10px;
+}
+
+.bl-art .bl-marked :is(ul, ol) {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+  list-style: none;
+  counter-reset: step;
+}
+
+.bl-art .bl-marked li {
+  position: relative;
+  min-height: 52px;
+  padding: 12px 16px 12px 58px;
+  border-radius: 14px;
+  background: #fff4ee;
+}
+
+.bl-art .bl-marked li::before {
+  content: "✕";
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #141414;
+  color: #fd5e28;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.bl-art .is-steps li::before {
+  counter-increment: step;
+  content: counter(step);
+}
+
+/* The header hides and shows on phones, so keep the progress bar above it. */
+.pg-blog .bl-bar {
+  z-index: 60;
+}
+
+.pg-blog .bl-grid h3 a {
+  color: #141414;
+  text-decoration: none;
+}
+
+.pg-blog.bl-art article h2 {
+  max-width: none;
+  margin-inline: 0;
+}
+
+.bl-art .bl-body > ul.bl-do {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* The one-line summary at the top of the About story. */
+.pg-about .proof {
+  margin-top: 28px;
+  padding: 30px;
+  border-radius: 24px;
+  background: #141414;
+  color: #fff;
+  text-align: center;
+}
+
+.pg-about .proof p {
+  max-width: 900px;
+  margin-inline: auto;
+  font-size: clamp(22px, 2.8vw, 34px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.pg-about .proof em {
+  font-style: normal;
+  color: #fd5e28;
+}
+
+.pg-about .proof ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  list-style: none;
+}
+
+.pg-about .proof li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px 6px 6px;
+  border-radius: 99px;
+  background: #fff;
+  color: #141414;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pg-about .proof img {
+  border-radius: 50%;
+}

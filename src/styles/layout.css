@@ -1,0 +1,341 @@
+.shell {
+  width: min(100% - 40px, var(--content));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--orange);
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+}
+
+/* Header */
+.site-header {
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-display), sans-serif;
+  padding: 16px 0;
+}
+
+.site-header.is-dark {
+  background: var(--night);
+  color: #fff;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display), sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo-photo {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  background: var(--orange);
+  transition: rotate 0.3s;
+}
+
+.logo:hover .logo-photo {
+  rotate: -8deg;
+}
+
+.header-nav {
+  display: flex;
+  gap: 34px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.header-nav a {
+  text-decoration: none;
+  padding: 4px 0;
+  background: linear-gradient(var(--orange), var(--orange)) left bottom / 0 2px no-repeat;
+  transition: background-size 0.3s;
+}
+
+.header-nav a:hover,
+.header-nav a[aria-current="page"] {
+  background-size: 100% 2px;
+}
+
+.header-cta,
+.pill-btn,
+.footer-cta,
+.dark-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  transition: translate 0.25s, box-shadow 0.25s;
+}
+
+.header-cta,
+.pill-btn,
+.footer-cta {
+  background: var(--orange);
+  color: #fff;
+  padding: 14px 22px;
+}
+
+.header-cta:hover,
+.pill-btn:hover,
+.footer-cta:hover,
+.dark-btn:hover {
+  translate: 0 -3px;
+  box-shadow: 0 10px 22px rgb(253 94 40 / 28%);
+}
+
+/* Footer */
+.site-footer {
+  background: var(--night);
+  color: #cfc9c5;
+  padding: 44px 0 30px;
+  font-size: 14px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr 1.15fr;
+  gap: 28px;
+}
+
+.site-footer .logo {
+  color: #fff;
+}
+
+.footer-brand p {
+  line-height: 1.7;
+  color: #a8a29d;
+  max-width: 280px;
+  margin: 22px 0;
+}
+
+.footer-cta {
+  color: var(--ink);
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-col h2 {
+  margin: 4px 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+
+.footer-col a {
+  text-decoration: none;
+  transition: translate 0.2s, color 0.2s;
+}
+
+.footer-col a:hover {
+  color: var(--orange);
+  translate: 4px 0;
+}
+
+.footer-legal {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid #2c2a29;
+  margin-top: 36px;
+  padding-top: 22px;
+  font-size: 12px;
+  color: #8f8985;
+}
+
+.footer-legal a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Motion */
+[data-reveal] {
+  transition: opacity 0.6s ease, transform 0.6s ease, translate 0.3s, box-shadow 0.3s;
+}
+
+[data-reveal].reveal-wait {
+  opacity: 0;
+  transform: translateY(26px);
+}
+
+.lift {
+  transition: opacity 0.6s ease, transform 0.6s ease, translate 0.3s, box-shadow 0.3s;
+}
+
+.lift:hover {
+  translate: 0 -6px;
+  box-shadow: 0 18px 36px rgb(20 20 20 / 16%);
+}
+
+.not-found {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+@media (max-width: 700px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Header menu: a normal row on wide screens, a menu button and dropdown on phones. */
+.header-menu {
+  display: contents;
+}
+
+.menu-btn {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    padding: 12px 0;
+    transition: transform 0.3s ease;
+  }
+
+  .site-header.is-away:not(:focus-within) {
+    transform: translateY(-100%);
+  }
+
+  .header-row {
+    flex-wrap: nowrap;
+  }
+
+  .menu-btn {
+    display: grid;
+    place-content: center;
+    gap: 4px;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 12px;
+    background: rgb(253 94 40 / 14%);
+    color: inherit;
+    cursor: pointer;
+  }
+
+  /* Three bars that fold into a close cross. */
+  .menu-btn i {
+    width: 22px;
+    height: 2.5px;
+    border-radius: 2px;
+    background: currentcolor;
+    transition: translate 0.25s, rotate 0.25s, scale 0.25s, opacity 0.2s;
+  }
+
+  .menu-btn i:last-child {
+    width: 14px;
+    justify-self: end;
+    transition-property: width, translate, rotate;
+  }
+
+  .menu-btn[aria-expanded="true"] i:first-child {
+    translate: 0 6.5px;
+    rotate: 45deg;
+  }
+
+  .menu-btn[aria-expanded="true"] i:nth-child(2) {
+    scale: 0 1;
+    opacity: 0;
+  }
+
+  .menu-btn[aria-expanded="true"] i:last-child {
+    width: 22px;
+    translate: 0 -6.5px;
+    rotate: -45deg;
+  }
+
+  .menu-btn[aria-expanded="true"] {
+    background: var(--orange);
+    color: #fff;
+  }
+
+  .header-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: calc(100% - 2px);
+    right: 20px;
+    width: min(250px, calc(100vw - 40px));
+    padding: 12px;
+    border-radius: 18px;
+    background: #fff;
+    color: var(--ink);
+    box-shadow: 0 18px 44px rgb(0 0 0 / 24%);
+    visibility: hidden;
+    opacity: 0;
+    translate: 0 -8px;
+    transform-origin: top right;
+    transition: opacity 0.2s, translate 0.2s, visibility 0.2s;
+  }
+
+  .site-header.is-open .header-menu {
+    visibility: visible;
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  .header-menu .header-nav {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 16px;
+  }
+
+  .header-menu .header-nav a {
+    padding: 12px;
+    border-radius: 10px;
+    background: none;
+  }
+
+  .header-menu .header-nav a[aria-current="page"] {
+    background: #fff4ee;
+    color: #c73f0c;
+  }
+
+  .header-menu .header-cta {
+    justify-content: center;
+  }
+}

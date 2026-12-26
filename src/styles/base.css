@@ -1,0 +1,64 @@
+:root {
+  --orange: #fd5e28;
+  --orange-ink: #d9480f;
+  --ink: #141414;
+  --night: #101010;
+  --soft: #fff4ee;
+  --content: 1216px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+[id] {
+  scroll-margin-top: 16px;
+}
+
+a {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Zero-specificity reset, so any section style can override it. */
+:where(h1, h2, h3, h4, p, ul, ol, figure, blockquote, dl, dd) {
+  margin: 0;
+  padding: 0;
+}
+
+/* Space Grotesk everywhere, including form fields, code and SVG text. */
+:root {
+  --font-inter: var(--font-display);
+}
+
+body :is(button, input, textarea, select, code, kbd, pre, blockquote, text) {
+  font-family: var(--font-display), sans-serif !important;
+}

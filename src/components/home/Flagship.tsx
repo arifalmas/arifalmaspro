@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
 import { ArticleMock } from "@/components/art/flagship";
+import { BookSticker } from "@/components/home/Stickers";
 import { CountUp } from "@/components/ui/CountUp";
 import { BLOG_METRICS, BUILD_STEPS } from "@/data/home";
 import { LINKS } from "@/data/site";
-import { BookSticker } from "@/components/home/Stickers";
+import { useState } from "react";
 
 export function Flagship() {
   const [step, setStep] = useState(4);
@@ -49,9 +49,11 @@ export function Flagship() {
         <BookSticker className="fv-book" aria-hidden="true" />
         <div className="fv-300">
           <b>
-            <CountUp value={300} />
+            <CountUp value={300} />+
           </b>
-          <span>blog contributions, approximately</span>
+          <span>SEO-Optimized Blog Written
+
+            Across technology, programming, career development, and education.</span>
         </div>
         <div className="fv-nums">
           {BLOG_METRICS.map((metric) => (

@@ -1,6 +1,9 @@
 export const SITE = {
   name: "Arif Almas",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://your-domain.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://your-domain.com").replace(
+    /\/$/,
+    "",
+  ),
   email: "arifalmasdev@gmail.com",
   location: "Bangladesh",
   timeZone: "Asia/Dhaka",
@@ -13,7 +16,7 @@ export const SITE = {
 export const LINKS = {
   linkedin: "https://www.linkedin.com/in/arifalmas/",
   facebook: "https://www.facebook.com/coder.arifalmas/",
-  phBlog: "https://blog.programming-hero.com/",
+  phBlog: "https://learn.programming-hero.com/",
   phSite: "https://www.programming-hero.com/",
   selorax: "https://selorax.io/",
 } as const;

@@ -1,11 +1,24 @@
-import type { MetadataRoute } from "next";
-import { SITE } from "@/data/site";
 import { getPosts } from "@/lib/posts";
+import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = "https://www.arifalmas.pro";
+
   const pages = ["", "/about", "/what-i-build", "/impact", "/blog", "/contact"];
+
   return [
-    ...pages.map((path) => ({ url: `${SITE.url}${path}` })),
-    ...getPosts().map((post) => ({ url: `${SITE.url}${post.path}`, lastModified: post.date })),
+    ...pages.map((path) => ({
+      url: `${baseUrl}${path}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: path === "" ? 1 : 0.8,
+    })),
+
+    ...getPosts().map((post) => ({
+      url: `${baseUrl}${post.path}`,
+      lastModified: new Date(post.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
   ];
 }

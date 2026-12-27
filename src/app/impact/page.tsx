@@ -1,3 +1,7 @@
+import { Brands } from "@/components/impact/Brands";
+import { HeroProof } from "@/components/impact/HeroProof";
+import { Intro } from "@/components/impact/Intro";
+import { Moments } from "@/components/impact/Moments";
 import {
   AssignmentTicks,
   ContributionDots,
@@ -6,20 +10,22 @@ import {
   MonthBlocks,
   PostLines,
   PostTiles,
-  SproutArt,
 } from "@/components/impact/Pictograms";
+import { Community, Documents, ReaderVoices, Recommendations, ReportCard } from "@/components/impact/Proof";
+import { PressFeature } from "@/components/press/PressFeature";
 import { CountUp } from "@/components/ui/CountUp";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { IMPACT } from "@/data/impact";
-import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { LWS } from "@/data/proof";
+import { breadcrumbSchema, PERSON_ID, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import "@/styles/impact-page.css";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-const title = "Impact at a Glance - Arif Almas";
+const title = "Arif Almas Impact at a Glance";
 const description =
-  "Arif Almas in numbers: blogs written, community support, assignment reviews, social posts and organic audience growth.";
+  "Explore Arif Almas's professional impact through 300+ blogs written, community building, programming education and digital growth";
 
 export const metadata = pageMetadata({ title, description, path: "/impact" });
 
@@ -52,10 +58,27 @@ export default function ImpactPage() {
             <h1>
               Small beginnings. <mark>Measurable contributions.</mark>
             </h1>
+            <Intro />
           </div>
-          <SproutArt />
+          <HeroProof />
         </header>
 
+        <Moments />
+        <Brands />
+        <Community />
+        <ReportCard />
+        <Documents />
+        <Recommendations />
+        <ReaderVoices />
+      </div>
+
+      <div className="ip-press">
+        <PressFeature />
+      </div>
+
+
+      <div className="shell ip-numbers">
+        <h2 className="ip-title">And if you like it in numbers.</h2>
         <div className="ip-grid">
           <StatCard tone="soft wide" value={plus(IMPACT.contributions)} label="Educational SEO Blogs Written" unit="1 dot = 1 contribution">
             <ContributionDots />
@@ -110,7 +133,21 @@ export default function ImpactPage() {
       </section>
 
       <JsonLd
-        graph={[webPageSchema("WebPage", "/impact", title, description), breadcrumbSchema([{ name: "Impact", path: "/impact" }])]}
+        graph={[
+          webPageSchema("ProfilePage", "/impact", title, description),
+          breadcrumbSchema([{ name: "Impact", path: "/impact" }]),
+          {
+            "@type": "Person",
+            "@id": PERSON_ID,
+            award: "4th place, Tech Talkies competition organized by Phitron",
+            hasCredential: {
+              "@type": "EducationalOccupationalCredential",
+              name: "Think in a Redux Way, Certificate of Excellence",
+              url: LWS.report,
+              recognizedBy: { "@type": "Organization", name: "Learn with Sumit" },
+            },
+          },
+        ]}
       />
     </div>
   );

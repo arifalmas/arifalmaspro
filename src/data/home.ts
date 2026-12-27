@@ -151,28 +151,39 @@ export const TEACHING_POINTS = [
 /** Real testimonials only: each seat stays a prompt until someone shares their words. */
 export const SEATS = [
   {
-    tab: "Student",
-    question: "Which concept or assignment did I help you understand?",
-    who: "Reserved: a student I supported",
-    context: "Learn with Sumit community",
+    tab: "Lead",
+    question:
+      "I can confidently say he’s one of the most efficient and reliable people I’ve worked with.",
+    who: "Sumit Saha",
+    context: "Founder of Analyzen and Learn with Sumit, managed me directly",
   },
   {
     tab: "Teammate",
-    question: "What was it like to work with me when things got busy?",
-    who: "Reserved: a teammate",
-    context: "Events and content work",
+    question:
+      "He doesn’t just focus on creating content; he thinks about the bigger picture, search intent, audience needs, brand visibility, and how content can contribute to overall growth.",
+    who: "Mehedi Hasan Sagar",
+    context: "Growth Marketing Lead, worked with me on the same team",
   },
   {
-    tab: "Collaborator",
-    question: "What changed while we worked together?",
-    who: "Reserved: a collaborator",
-    context: "Personal branding and content",
+    tab: "Developer",
+    question:
+      "His skillful execution and attention to detail consistently result in visually stunning and user-friendly websites.",
+    who: "Ferdous Sohag",
+    context: "Software Developer at Analyzen",
   },
   {
-    tab: "Lead",
-    question: "What would you trust me with next?",
-    who: "Reserved: someone who led my work",
-    context: "Roles and projects",
+    tab: "Learner",
+    question:
+      "It made complex concepts easy to understand and provided clear guidance to start using AI.",
+    who: "A blog reader",
+    context: "Programming Hero Blog reader survey",
+  },
+  {
+    tab: "Reader",
+    question:
+      "Apnader blog amader sikhar sahos jogay. Ami apnader course a joine hoyechi blog dekhe.",
+    who: "A blog reader",
+    context: "Programming Hero Blog reader survey",
   },
 ];
 

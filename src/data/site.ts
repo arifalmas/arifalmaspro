@@ -43,6 +43,7 @@ export const FOOTER_COLUMNS = [
   {
     title: "Work",
     links: [
+      { label: "Books", href: "/book" },
       { label: "Events", href: "/#events" },
       { label: "Personal Branding", href: "/what-i-build#b4" },
       { label: "Teaching", href: "/#teaching" },

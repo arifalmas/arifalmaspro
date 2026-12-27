@@ -122,8 +122,8 @@ export function MonthBlocks() {
 export function GrowthBars() {
   return (
     <svg className="ip-art" viewBox="0 0 320 224" role="img" aria-label="Two bars drawn to scale: about 2,000 and about 17,000">
-      <rect className="grow" x="6" y="163" width="90" height="21" rx="7" fill="#fff" />
-      <rect className="grow" x="186" y="5" width="90" height="179" rx="14" fill="#141414" />
+      <rect className="grow" x="6" y="163" width="90" height="21" rx="7" fill="#ffb597" />
+      <rect className="grow" x="186" y="5" width="90" height="179" rx="14" fill="#fd5e28" />
       <path className="trail" d="M51 148C57 62 90 18 171 12" fill="none" stroke="#141414" strokeWidth="5" strokeLinecap="round" strokeDasharray="1 14" />
       <path d="M156 0l19 12-19 13" fill="none" stroke="#141414" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
       <g fontSize="15" fontWeight="700" fill="#141414" textAnchor="middle">
@@ -134,24 +134,25 @@ export function GrowthBars() {
   );
 }
 
-export function SproutArt() {
+export function GrowthArt() {
   return (
-    <svg className="ip-sprout" viewBox="0 0 320 320" aria-hidden="true">
+    <svg className="ip-sprout" viewBox="0 0 320 320" role="img" aria-label="Growth from learning to writing, teaching and leading">
       <circle cx="160" cy="160" r="159" fill="#fff4ee" />
       {[
-        [35, 240, 37, "#ffd9cb"],
-        [101, 210, 67, "#ffb597"],
-        [167, 174, 103, "#fd8a5c"],
-        [233, 129, 148, "#fd5e28"],
-      ].map(([x, y, height, fill], i) => (
-        <rect key={x} className="rise" style={delay(i * 8)} x={x} y={y} width="51" height={height} rx="12" fill={fill as string} />
+        [40, 208, 44, "#ffd9cb", "Learn"],
+        [103, 180, 72, "#ffb597", "Write"],
+        [166, 148, 104, "#fd8a5c", "Teach"],
+        [229, 112, 140, "#fd5e28", "Lead"],
+      ].map(([x, y, height, fill, label], i) => (
+        <g key={label}>
+          <rect className="rise" style={delay(i * 8)} x={x} y={y} width="51" height={height} rx="12" fill={fill as string} />
+          <text x={Number(x) + 25.5} y="274" textAnchor="middle" fontSize="13" fontWeight="700" fill="#141414">
+            {label}
+          </text>
+        </g>
       ))}
-      <circle className="seed" cx="61" cy="223" r="7" fill="#141414" />
-      <g className="leaves">
-        <path d="M258 129V68" stroke="#141414" strokeWidth="5" strokeLinecap="round" />
-        <path d="M258 87c-30 0-48-15-50-42 30-3 50 14 50 42z" fill="#141414" />
-        <path d="M258 70c-3-30 20-48 54-44 0 32-23 48-54 44z" fill="#fd5e28" stroke="#141414" strokeWidth="4" strokeLinejoin="round" />
-      </g>
+      <path className="trend" pathLength="1" d="M50 184 L128 152 L170 160 L262 76" fill="none" stroke="#141414" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+      <path className="tip" d="M236 74 L266 72 L264 102" fill="none" stroke="#141414" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }

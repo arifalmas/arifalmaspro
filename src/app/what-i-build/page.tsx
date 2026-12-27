@@ -1,14 +1,14 @@
-import Link from "next/link";
 import { AiArt, BlockStack, BrandArt, CommunityArt, ContentArt, ExperimentStepIcon, IdeasArt, PeopleStepIcon, PlatformArt, StrategyStepIcon, ValueStepIcon } from "@/components/art/build";
 import { Band } from "@/components/ui/Band";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { APPROACH, BUILDS } from "@/data/build";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
+import Link from "next/link";
 
-const title = "What I Build · Content systems, platforms, communities and AI · Arif Almas";
+const title = "What I Build | Projects & Digital Platforms - Arif Almas";
 const description =
-  "Content and growth systems, knowledge hubs, learning communities, personal brands, AI business experiences and independent experiments by Arif Almas.";
+  "Explore digital platforms, content systems, SEO projects, learning communities and AI-powered business solutions built by Arif Almas.";
 
 export const metadata = pageMetadata({ title, description, path: "/what-i-build" });
 

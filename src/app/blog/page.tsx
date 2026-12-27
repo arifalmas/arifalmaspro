@@ -6,8 +6,8 @@ import { getPosts } from "@/lib/posts";
 import { breadcrumbSchema, PERSON_ID } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
-const title = "Blog · SEO, content and AI search · Arif Almas";
-const description = "Practical notes on SEO, content, community and AI search by Arif Almas.";
+const title = "The Growth Journal | SEO, Content & AI – Arif Almas";
+const description = "Insights on SEO, content strategy, AI search and community building by Arif Almas.";
 
 export const metadata = pageMetadata({ title, description, path: "/blog" });
 

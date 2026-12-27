@@ -1,6 +1,3 @@
-import type { Metadata, Viewport } from "next";
-import localFont from "next/font/local";
-import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { RevealObserver } from "@/components/layout/RevealObserver";
@@ -8,7 +5,22 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { SITE } from "@/data/site";
 import { personSchema, websiteSchema } from "@/lib/schema";
 import "@/styles/globals.css";
+import { GoogleTagManager } from '@next/third-parties/google';
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
+import type { ReactNode } from "react";
 
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        {children}
+
+        <GoogleTagManager gtmId="GTM-NTF9FW8K" />
+      </body>
+    </html>
+  )
+}
 const display = localFont({
   src: "./space-grotesk-latin-wght-normal.woff2",
   variable: "--font-display",

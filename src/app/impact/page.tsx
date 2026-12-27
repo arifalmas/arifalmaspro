@@ -1,5 +1,3 @@
-import Link from "next/link";
-import type { ReactNode } from "react";
 import {
   AssignmentTicks,
   ContributionDots,
@@ -16,10 +14,12 @@ import { IMPACT } from "@/data/impact";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import "@/styles/impact-page.css";
+import Link from "next/link";
+import type { ReactNode } from "react";
 
-const title = "Impact at a Glance · Arif Almas";
+const title = "Impact at a Glance - Arif Almas";
 const description =
-  "Arif Almas in numbers: blog contributions, community support, assignment reviews, social posts and organic audience growth.";
+  "Arif Almas in numbers: blogs written, community support, assignment reviews, social posts and organic audience growth.";
 
 export const metadata = pageMetadata({ title, description, path: "/impact" });
 
@@ -57,7 +57,7 @@ export default function ImpactPage() {
         </header>
 
         <div className="ip-grid">
-          <StatCard tone="soft wide" value={plus(IMPACT.contributions)} label="Educational blog contributions" unit="1 dot = 1 contribution">
+          <StatCard tone="soft wide" value={plus(IMPACT.contributions)} label="Educational SEO Blogs Written" unit="1 dot = 1 contribution">
             <ContributionDots />
           </StatCard>
           <StatCard tone="dark wide" value={plus(IMPACT.members)} label="Community members in a community I supported" unit="1 figure = 1,000 members">

@@ -7,7 +7,7 @@ import { LINKS, SITE } from "@/data/site";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
-const title = "Contact Arif Almas · LinkedIn, email and Facebook";
+const title = "Contact with Arif Almas";
 const description =
   "Contact Arif Almas in Bangladesh for collaboration, academic opportunities, SEO, content and AI projects.";
 

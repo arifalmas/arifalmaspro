@@ -1,18 +1,18 @@
-import Image from "next/image";
-import { CompassIcon, ExperimentIcon, LearnAloneIcon, PeopleIcon, RouteArt, ShareIcon, SignatureArt, VennArt } from "@/components/art/about";
 import { AboutHero } from "@/components/about/AboutHero";
 import { Curiosities } from "@/components/about/Curiosities";
-import { Band, Heading } from "@/components/ui/Band";
+import { CompassIcon, ExperimentIcon, LearnAloneIcon, PeopleIcon, RouteArt, ShareIcon, SignatureArt, VennArt } from "@/components/art/about";
+import { WinkSticker } from "@/components/home/Stickers";
 import { PressFeature } from "@/components/press/PressFeature";
+import { Band, Heading } from "@/components/ui/Band";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { ASPIRATIONS, BELIEFS, LEARNING, QUESTIONS } from "@/data/about";
+import { EXPERIENCE } from "@/data/experience";
 import { LINKS, SITE } from "@/data/site";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
-import { EXPERIENCE } from "@/data/experience";
-import { WinkSticker } from "@/components/home/Stickers";
+import Image from "next/image";
 
-const title = "About Arif Almas · A curious mind from Bangladesh";
+const title = "About Arif Almas - A curious mind from Bangladesh";
 const description =
   "Arif Almas started exploring programming around age 14. His story, education, curiosities, academic direction and the principles behind his work.";
 

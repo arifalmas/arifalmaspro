@@ -14,9 +14,9 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
-const title = "Arif Almas · SEO, content and AI search from Bangladesh";
+const title = "Arif Almas - Building Beyond Borders";
 const description =
-  "Portfolio of Arif Almas, a growth and content strategist from Bangladesh: SEO, AI search visibility, programming education and developer community work.";
+  "Meet Arif Almas, a Bangladeshi entrepreneur and technology enthusiast building digital experiences, communities and ideas with global ambitions.";
 
 export const metadata = pageMetadata({ title, description, path: "/" });
 

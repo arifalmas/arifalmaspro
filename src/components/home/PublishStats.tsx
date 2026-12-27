@@ -1,15 +1,15 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { CountUp } from "@/components/ui/CountUp";
 import { BLOG_METRICS } from "@/data/home";
 import { LINKS } from "@/data/site";
 import { prefersReducedMotion, useInView } from "@/lib/useInView";
+import { useEffect, useState } from "react";
 
 export function PublishStats() {
   const [active, setActive] = useState(0);
   const [taps, setTaps] = useState(0);
-  const [ref, inView] = useInView<HTMLElement>(0.3);
+  const [ref, inView] = useInView < HTMLElement > (0.3);
 
   // Rotate through the numbers until the visitor picks one.
   useEffect(() => {
@@ -27,7 +27,7 @@ export function PublishStats() {
         </a>
       </div>
       <h3 className="is-hook">
-        You hit publish. <mark>Then what?</mark>
+        I hit publish. <mark>Then what?</mark>
       </h3>
       <p className="is-sub">Someone in search of an answer finds it. Tap a number to watch it add up.</p>
       <div className="is-tabs" role="group" aria-label="Blog statistics">

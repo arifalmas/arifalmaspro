@@ -18,6 +18,9 @@ const display = localFont({
 });
 
 export const metadata: Metadata = {
+  verification: {
+    google: "9mMNCCNO_INHItVmJMR4XlV_YwsEybUOlYU3_kq0xOo",
+  },
   metadataBase: new URL(SITE.url),
   title: {
     default: SITE.name,

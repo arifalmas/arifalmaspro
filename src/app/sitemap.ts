@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog",
     "/contact",
     "/hire-me",
-    "book",
+    "/book",
   ];
 
   return [

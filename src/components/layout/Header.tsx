@@ -1,10 +1,10 @@
 "use client";
 
+import { NAV, SITE } from "@/data/site";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { NAV, SITE } from "@/data/site";
 
 export function Logo() {
   return (
@@ -82,8 +82,8 @@ export function Header() {
               </Link>
             ))}
           </nav>
-          <Link href="/contact" className="header-cta" onClick={close}>
-            Get in touch <span aria-hidden="true">↗</span>
+          <Link href="/hire-me" className="header-cta" onClick={close}>
+            Hire me <span aria-hidden="true">↗</span>
           </Link>
         </div>
       </div>

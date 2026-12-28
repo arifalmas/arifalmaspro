@@ -17,6 +17,7 @@ const display = localFont({
   weight: "300 700",
 });
 
+< meta name="msvalidate.01" content="3F791BC737602A0E7B497B72279338C8" />
 export const metadata: Metadata = {
   verification: {
     google: "9mMNCCNO_INHItVmJMR4XlV_YwsEybUOlYU3_kq0xOo",

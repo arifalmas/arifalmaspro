@@ -82,8 +82,8 @@ export function Header() {
               </Link>
             ))}
           </nav>
-          <Link href="/hire-me" className="header-cta" onClick={close}>
-            Hire me <span aria-hidden="true">↗</span>
+          <Link href="/contact" className="header-cta" onClick={close}>
+            Get in touch <span aria-hidden="true">↗</span>
           </Link>
         </div>
       </div>

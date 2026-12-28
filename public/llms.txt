@@ -3,24 +3,27 @@
 > Arif Almas is an SEO and content professional from Bangladesh who also builds websites.
 
 ## Main pages
-- [About](https://arifalmas.vercel.app/about): Story, education, interests and principles
-- [Impact](https://arifalmas.vercel.app/impact): Work results, recommendations, certificates and reader feedback
-- [What I build](https://arifalmas.vercel.app/what-i-build): Areas of work and projects
-- [Hire me](https://arifalmas.vercel.app/hire-me): Services, what each includes and how to start
-- [Contact](https://arifalmas.vercel.app/contact): How to get in touch
+- [About](https://arifalmas.pro/about): Story, education, interests and principles
+- [Impact](https://arifalmas.pro/impact): Work results, recommendations, certificates and reader feedback
+- [What I build](https://arifalmas.pro/what-i-build): Areas of work and projects
+- [Hire me](https://arifalmas.pro/hire-me): Services, what each includes and how to start
+- [Blog](https://arifalmas.pro/blog): Articles on SEO, AI search, content and learning
+- [Book](https://arifalmas.pro/book): The Making of You, a PDF ebook
+- [Contact](https://arifalmas.pro/contact): How to get in touch
 
 ## Services
-- [SEO, GEO and AI Search Visibility](https://arifalmas.vercel.app/hire-me#seo-geo-ai-search): I help your pages get found on Google and understood by AI answer engines, starting with what your audience actually asks.
-- [Growth and Marketing](https://arifalmas.vercel.app/hire-me#growth-marketing): I look for where your audience already is, set a clear goal, then plan content and distribution around it.
-- [Web Content and Development](https://arifalmas.vercel.app/hire-me#web-content-development): Words and website built together: page structure, copy and a fast, search friendly Next.js site.
-- [Brand Strategy and Content Strategy](https://arifalmas.vercel.app/hire-me#brand-content-strategy): I shape what you want to be known for, who you are talking to and what you should keep saying.
-- [Content Visualization and Social Media Growth](https://arifalmas.vercel.app/hire-me#visualization-social-growth): I turn complex ideas into clear visuals, short scripts and posts that people stop for and reply to.
-- [Sales and Leads](https://arifalmas.vercel.app/hire-me#sales-leads): I connect your content to a next step, so an interested reader knows how to ask, book or buy.
-- [Team Lead and Direction](https://arifalmas.vercel.app/hire-me#team-lead-direction): I set priorities, split the work clearly and support people while they get it done.
+- [SEO, GEO and AI Search Visibility](https://arifalmas.pro/hire-me#seo-geo-ai-search): I help your pages get found on Google and understood by AI answer engines, starting with what your audience actually asks.
+- [Growth and Marketing](https://arifalmas.pro/hire-me#growth-marketing): I look for where your audience already is, set a clear goal, then plan content and distribution around it.
+- [Web Content and Development](https://arifalmas.pro/hire-me#web-content-development): Words and website built together: page structure, copy and a fast, search friendly Next.js site.
+- [Brand Strategy and Content Strategy](https://arifalmas.pro/hire-me#brand-content-strategy): I shape what you want to be known for, who you are talking to and what you should keep saying.
+- [Content Visualization and Social Media Growth](https://arifalmas.pro/hire-me#visualization-social-growth): I turn complex ideas into clear visuals, short scripts and posts that people stop for and reply to.
+- [Sales and Leads](https://arifalmas.pro/hire-me#sales-leads): I connect your content to a next step, so an interested reader knows how to ask, book or buy.
+- [Team Lead and Direction](https://arifalmas.pro/hire-me#team-lead-direction): I set priorities, split the work clearly and support people while they get it done.
 
 ## Writing
-- [SEO, AEO and GEO: What Matters for AI Search in 2026](https://arifalmas.vercel.app/blog/seo-aeo-geo): A practical 2026 guide to showing up in Google AI Overviews and AI Mode: what still matters, what you can skip, and a short checklist.
-- [The Making of You](https://arifalmas.vercel.app/book): A PDF ebook for ages 18 to 25 by Arif Almas
+- [About Arif Almas](https://arifalmas.pro/blog/about-arif-almas-details): His story, education, work experience, skills, projects, community work and goals
+- [SEO, AEO and GEO: What Matters for AI Search in 2026](https://arifalmas.pro/blog/seo-aeo-geo): A practical 2026 guide to showing up in Google AI Overviews and AI Mode: what still matters, what you can skip, and a short checklist.
+- [Why Programming Hero Started FDE-Minded Full Stack Engineering](https://arifalmas.pro/blog/why-programming-hero-started-fde-minded-full-stack-engineering): How AI changed developer work, what is new in FDE Batch 1, who it suits and what it cannot promise.
 
 ## Contact
 - Email: arifalmasdev@gmail.com

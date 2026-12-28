@@ -10,7 +10,7 @@ const TONES = {
 export function Cover({ tone, label }: { tone: CoverTone; label: string }) {
   const c = TONES[tone];
   return (
-    <svg className="bl-cover" viewBox="0 0 400 220" role="img" aria-label={label}>
+    <svg className="bl-cover" viewBox="0 0 400 220" role={label ? "img" : undefined} aria-label={label || undefined} aria-hidden={label ? undefined : true}>
       <rect width="400" height="220" rx="20" fill={c.bg} />
       <rect x="40" y="46" width="250" height="34" rx="17" fill="none" stroke={c.line} strokeWidth="3" />
       <circle cx="62" cy="63" r="7" fill="none" stroke={c.icon} strokeWidth="3" />

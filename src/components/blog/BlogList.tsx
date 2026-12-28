@@ -1,10 +1,10 @@
 "use client";
 
-import Link from "next/link";
-import { useState } from "react";
+import { Band } from "@/components/ui/Band";
 import { TOPICS, UPCOMING } from "@/data/blog";
 import type { PostSummary } from "@/lib/posts";
-import { Band } from "@/components/ui/Band";
+import Link from "next/link";
+import { useState } from "react";
 import { Cover } from "./Cover";
 
 export function BlogList({ posts }: { posts: PostSummary[] }) {
@@ -88,22 +88,7 @@ export function BlogList({ posts }: { posts: PostSummary[] }) {
             </ul>
           </>
         )}
-        {upcoming.length > 0 && (
-          <>
-            <h2 className="bl-h">Up next</h2>
-            <ul className="bl-list bl-grid">
-              {upcoming.map((post) => (
-                <li key={post.title} className="bl-item lift">
-                  <article>
-                    <Cover tone={post.tone} label={`${post.label} article cover`} />
-                    <p className="bl-tag">{post.label} · Coming soon</p>
-                    <h3>{post.title}</h3>
-                  </article>
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
+
         {!featured && upcoming.length === 0 && <p className="bl-none">No article matches yet.</p>}
       </Band>
     </>

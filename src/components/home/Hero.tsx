@@ -20,13 +20,13 @@ export function Hero() {
           My <IdeaSticker className="sticker sticker-idea" /> Beginning.
         </h1>
         <p className="hero-sub">
-          I&apos;m <mark className="mark-orange">Arif Almas</mark> From Bangl<span className="flag-a">a</span>desh to
-          the world - turning tech into impactful ideas and <mark className="mark-green">communities.</mark>
+          I&apos;m <b>Arif Almas</b> From Bangl<span className="flag-a">a</span>desh to
+          the world - turning tech into impactful ideas and  communities.
         </p>
         <Link href="/about" className="pill-btn">
           About Me <span aria-hidden="true">↗</span>
         </Link>
       </div>
-    </section>
+    </section >
   );
 }

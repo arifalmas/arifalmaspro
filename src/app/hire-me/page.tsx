@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 import "@/styles/hire.css";
 import Link from "next/link";
 
-const title = "Hire Arif Almas: SEO & AI Search Specialist, Content Strategist";
+const title = "Hire Arif Almas for your Brand";
 const description =
   "Hire Arif Almas as an SEO and AI search specialist or content strategist. Also open to growth marketing, website content and content team lead roles.";
 

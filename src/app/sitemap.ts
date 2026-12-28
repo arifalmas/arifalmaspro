@@ -4,7 +4,16 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.arifalmas.pro";
 
-  const pages = ["", "/about", "/what-i-build", "/impact", "/blog", "/contact"];
+  const pages = [
+    "",
+    "/about",
+    "/what-i-build",
+    "/impact",
+    "/blog",
+    "/contact",
+    "/hire-me",
+    "book",
+  ];
 
   return [
     ...pages.map((path) => ({
